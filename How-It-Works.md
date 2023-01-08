@@ -1,14 +1,14 @@
 The MMM Project consists of a Server that sends Midi messages (Musial Commands) to one or more Client Devices that execute the playing of received musical notes. 
 
 ## Midi Messages
-Raw Midi messages are used for seamless compatibility between MMM and other Midi devices. The Midi protocol has 16 channels over which messages can be sent. Midi channels 1-4 could contain the songs Melody and Harmonies, channel 7 could be a guitar solo, and 10 designated the drum track. 
-Midi messages consist of a header With the MSB (Most Significant Bit) set. The header contains the Midi messages type and channel followed by associated Data bytes. The most basic Midi messages consist of Note On and Note Off events followed by messages specifying changes in Note velocity and Pitchbending. 
+Raw Midi messages are used for seamless compatibility between MMM and other Midi devices. The Midi protocol has 16 channels over which messages can be sent. Midi channels 1-4 could contain a songs Melody and Harmonies while channel 7 could be a guitar solo, and 10 designated the drum track. 
+Midi messages consist of a Header With the MSB (Most Significant Bit) set to 1. The Header contains the Midi messages type and channel followed by associated Data bytes. The most basic Midi messages consist of Note On and Note Off events followed by messages specifying changes in Note velocity and Pitchbending. 
 
 ## SysEx Messages
 A Custom Midi Message User defined to configure Client Devices
 
 ## Server
-The server can be any application that takes a midi input such as a Keyboard, DAW, or Midi file and forwards the messages to a pool of devices over most commonly Serial, UDP, or MIDI Din connection. Some examples would be the (Work in Progress) Web Configuration GUI or as all MMM messages are raw MIDI messages a tool such as _Hairless MIDI_. 
+The server can be any application that takes a midi input such as a Keyboard, DAW (Digital Audio Workstation), or Midi file and forwards the messages to a pool of devices over a Serial, UDP, or MIDI DIN connection. Some examples would be the (Work in Progress) Web Configuration GUI or as all MMM messages are raw MIDI messages a tool such as _Hairless MIDI_. 
 
 ## Client Device
 The Client Device is responsible for receiving Midi Messages Mapping Notes to Instruments and controlling the playing of physical Instruments. 
