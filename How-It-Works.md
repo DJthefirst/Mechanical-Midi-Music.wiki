@@ -10,4 +10,5 @@ A Custom Midi Message User defined to configure Client Devices
 ## Server
 The server can be any application that takes a midi input such as a Keyboard, DAW, or Midi file and forwards the messages to a pool of devices over most commonly Serial, UDP, or MIDI Din connection. Some examples would be the (Work in Progress) Web Configuration GUI or as all MMM messages are raw MIDI messages a tool such as _Hairless MIDI_. 
 
-## Client
+## Client Device
+The Client Device is responsible for receiving Midi Messages Mapping Notes to Instruments and controlling the playing of physical Instruments. Each Device is broken into a Network Handler, a Message Handler, a pool of note Distributors, and an Instrument Controller.  
