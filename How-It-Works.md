@@ -1,4 +1,4 @@
-The MMM Project consists of a Server that sends Midi messages (Musial Commands) and one or more Client Devices that execute the playing of received musical notes. 
+The MMM Project consists of a Server that sends Midi messages (Musial Commands) to one or more Client Devices that execute the playing of received musical notes. 
 
 ## Midi Messages
 Raw Midi messages are used for seamless compatibility between MMM and other Midi devices. The Midi protocol has 16 channels over which messages can be sent. Midi channels 1-4 could contain the songs Melody and Harmonies, channel 7 could be a guitar solo, and 10 designated the drum track. 
