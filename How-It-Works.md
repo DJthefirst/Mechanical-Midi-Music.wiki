@@ -7,7 +7,7 @@ Raw MIDI messages are used for seamless compatibility between MMM and other MIDI
 
 ![image](https://github.com/DJthefirst/Mechanical-Midi-Music/assets/37967524/d0eb085d-8564-49f9-9d86-fbcfbf196dd6)
 
-MIDI messages consist of a Header With the MSB (Most Significant Bit) set to 1. The Header contains the Midi messages type and channel followed by associated Data bytes. The most basic MIDI messages consist of Note On and Note Off events followed by messages specifying changes in Note velocity and Pitchbending. 
+MIDI messages consist of a Header With the MSB (Most Significant Bit) set to 1. The Header contains the MIDI messages type and channel followed by associated Data bytes. The most basic MIDI messages consist of Note On and Note Off events followed by messages specifying changes in Note velocity and Pitchbending. 
 
 ## SysEx Messages
 A Custom MIDI Message User defined to configure Client Devices
@@ -18,13 +18,13 @@ The server can be any application that takes a MIDI input such as a Keyboard, DA
 ![image](https://github.com/DJthefirst/Mechanical-Midi-Music/assets/37967524/e1dd2a7a-d08b-4360-a184-07a9a55fdb3f)
 
 ## Client Device
-The Client Device is responsible for receiving Midi Messages Mapping Notes to Instruments and controlling the playing of physical Instruments. 
+The Client Device is responsible for receiving MIDI Messages Mapping Notes to Instruments and controlling the playing of physical Instruments. 
 
 Each Device is broken into a Network Handler, a Message Handler, a pool of note Distributors, and an Instrument Controller. The network Handler manages incoming and outgoing messages over Serial, UDP, or DIN. the incoming messages are stored in a MidiMessage struct and passed to the Message Handler.
 
 The MessageHandler is responsible for parsing and sorting messages. The message handler sorts between Instrument-specific messages, Device-specific messages, and custom SysEx messages. The MessageHandler also keeps track of the message Distributors and forwards instrument-specific messages to their designated Distributors according to channel. 
 
-The Distributors are in charge of distributing messages across a pool of virtual instruments. Each distributor is configured with a list of accepted midi channels a distribution method and a list of instruments to manage. When the device receives a new Note On message the MessageHandler passes the message to the distributors that accept the messages channel. Then based on the distribution method the distributor will sort through all of the instruments in its pool and return the best match based on its position and the number of concurrent notes each instrument is playing.
+The Distributors are in charge of distributing messages across a pool of virtual instruments. Each distributor is configured with a list of accepted MIDI channels a distribution method and a list of instruments to manage. When the device receives a new Note On message the MessageHandler passes the message to the distributors that accept the messages channel. Then based on the distribution method the distributor will sort through all of the instruments in its pool and return the best match based on its position and the number of concurrent notes each instrument is playing.
 
 ![image](https://github.com/DJthefirst/Mechanical-Midi-Music/assets/37967524/9d279484-fa0e-4a92-a82e-523c1bf28e9d)
 
