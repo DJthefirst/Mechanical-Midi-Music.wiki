@@ -13,7 +13,7 @@ MIDI messages consist of a Header With the MSB (Most Significant Bit) set to 1. 
 A Custom MIDI Message User defined to configure Client Devices
 
 ## Server
-The server can be any application that takes a MIDI input such as a Keyboard, DAW (Digital Audio Workstation), or MIDI file and forwards the messages to a pool of devices over a Serial, UDP, or MIDI DIN connection. The Server sends standard MIDI messages to every connected device and SysEx configuration commands to individual devices. Some examples would be the Web Configuration GUI or as all MMM messages are raw MIDI messages a tool such as _Hairless MIDI_. 
+The server can be any application that takes a MIDI input such as a Keyboard, DAW (Digital Audio Workstation), or MIDI file and forwards the messages to a pool of devices over a Serial, UDP, or MIDI DIN connection. The Server sends standard MIDI messages to every connected device and SysEx configuration commands to individual devices. Some examples would be the Web Configuration GUI or as all MMM messages are raw MIDI messages a tool such as [_Hairless MIDI_](https://projectgus.github.io/hairless-midiserial/?source=post_page---------------------------). 
 
 ![image](https://github.com/DJthefirst/Mechanical-Midi-Music/assets/37967524/e1dd2a7a-d08b-4360-a184-07a9a55fdb3f)
 
