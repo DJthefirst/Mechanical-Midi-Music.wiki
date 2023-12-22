@@ -1,3 +1,4 @@
+## Project Overview
 The MMM Project consists of a Server that sends MIDI messages (Musial Commands) to one or more Client Devices that execute the playing of received musical notes. The Server receives MIDI Messages from MIDI Files, Keyboards, and DAWs (Digital Audio Workstation).
 
 ![image](https://github.com/DJthefirst/Mechanical-Midi-Music/assets/37967524/529b4a9e-b0d1-4637-b100-8ff20cb0fc21)
