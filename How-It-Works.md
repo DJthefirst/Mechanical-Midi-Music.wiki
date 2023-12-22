@@ -35,4 +35,4 @@ Currently, there are two main instrument types PWM-based and Toggled.
 
 PWM-based instruments include FloppyDrives, StepperMotors, Piezo Buzzers, and other devices that have a motor. These devices produce music by toggling a pin at the frequency of the desired note. ex. 440hz for A4. PWM instruments do not produce accurate pitches at high frequencies as the microprocessor can not toggle pins fast enough. 
 
-Toggled instruments require less overhead as they do not need constant updating to play music. Such instruments include mallet instruments such as drums and bells where each note requires only a pin pulse and resonant instruments like Trumpet, Piano, and Guitar where instruments have states of playing or not playing.
+Toggled instruments include mallet instruments such as drums and bells where each note requires only a pin pulse and resonant instruments like Trumpet, Piano, and Guitar where instruments have states of playing or not playing. Toggled instruments require less overhead as they naturally produce pitches.
