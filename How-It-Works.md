@@ -30,7 +30,7 @@ The Distributors are in charge of distributing messages across a pool of virtual
 
 The InstrumentController keeps track of playing all instruments and IO. There is only one Instrument Controller per device so individual instruments are often stored in arrays. The InstrumentController runs a periodic interrupt to update IO in accordance with the playing of notes. An example of this interrupt might be the toggling of a pin at 440hz producing a squarewave A4 Note. Several helper functions are used by Distributors such as isNoteActive for determining what instruments to play and stop playing notes on.
 
-##Instrument Types
+## Instrument Types
 Currently, there are two main instrument types PWM-based and Toggled. 
 
 PWM-based instruments include FloppyDrives, StepperMotors, Piezo Buzzers, and other devices that have a motor. These devices produce music by toggling a pin at the frequency of the desired note. ex. 440hz for A4. PWM instruments do not produce accurate pitches at high frequencies as the microprocessor can not toggle pins fast enough. 
