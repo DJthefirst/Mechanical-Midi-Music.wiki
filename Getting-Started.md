@@ -12,5 +12,32 @@ The first part you will need for this project is a microcontroller. The microcon
 
 (Binaries)
 
-# Software
-- 
+# Software (*\*NOTE\*# * For Developers. Use at own risk. Subject to change at any time. Please wait for an official release ~Summer 2024)
+### 1. Download VScode and Install the Platform IO extension.
+### 2. Download ESP32_Client_V1.0 from this Repo and open it in VS code. 
+### 3. In VS code click the Home Icon to open platform IO, Select Boards, Search for your Dev Kit, and open the link.
+<img width="1279" alt="image" src="https://github.com/DJthefirst/Mechanical-Midi-Music/assets/37967524/9e7623ca-7136-4957-a431-923e0c0591c8">
+
+### 4. On the open webpage scroll down to configuration and copy the text, Paste this in the platformio.ini file at the root of the project replacing the existing microcontroller configuration.
+![image](https://github.com/DJthefirst/Mechanical-Midi-Music/assets/37967524/c6cce761-d77f-4738-bd3e-f3051ed7cd51)
+![image](https://github.com/DJthefirst/Mechanical-Midi-Music/assets/37967524/508c330c-53a9-447b-842f-90cd03d10cd7)
+
+### 5. In src/main.cpp uncomment Your selected instrument type. Only one instrument type should be uncommented. Device Config and Network Type are work-in-progress features. 
+![image](https://github.com/DJthefirst/Mechanical-Midi-Music/assets/37967524/83311960-e2a0-4c69-af93-d4571bbc4e27)
+
+### 6. In src/Configs/ Create a new Configuration file or modify an existing one. Leave ADDRESSABLE_LEDS disabled. Make sure to change your MAX_NUM_INSTRUMENTS and pins making sure the number of pins matches the number of pins listed in the array.
+<img width="1060" alt="image" src="https://github.com/DJthefirst/Mechanical-Midi-Music/assets/37967524/6fbcbd3a-0629-4495-bdaf-80c6a889cecd">
+
+### 7. In src/Device.h #include your config file.
+<img width="1037" alt="image" src="https://github.com/DJthefirst/Mechanical-Midi-Music/assets/37967524/c3fcb967-df61-4a21-a7f3-ef4adef5ac7d">
+
+### 8. Plug in your microcontroller and select the upload button 
+<img width="734" alt="image" src="https://github.com/DJthefirst/Mechanical-Midi-Music/assets/37967524/8422a4de-5383-43c5-aea7-0ebb00687927">
+
+### 9. After Uploading simply open the [GUI](https://mechanical-midi-music.vercel.app/).
+
+### 10. In the GUI click
+
+If you encounter any issues create an Issue on GitHub. *Note* This is an in-development project so expect changes, quarks, and bugs.
+
+
