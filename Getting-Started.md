@@ -12,7 +12,7 @@ The first part you will need for this project is a microcontroller. The microcon
 
 (Binaries)
 
-# Software (*\*NOTE\*# * For Developers. Use at own risk. Subject to change at any time. Please wait for an official release ~Summer 2024)
+# Software (*\*NOTE\** For Developers. Use at own risk. Subject to change at any time. Please wait for an official release ~Summer 2024)
 ### 1. Download VScode and Install the Platform IO extension.
 ### 2. Download ESP32_Client_V1.0 from this Repo and open it in VS code. 
 ### 3. In VS code click the Home Icon to open platform IO, Select Boards, Search for your Dev Kit, and open the link.
