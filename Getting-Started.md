@@ -36,7 +36,12 @@ The first part you will need for this project is a microcontroller. The microcon
 
 ### 9. After Uploading simply open the [GUI](https://mechanical-midi-music.vercel.app/).
 
-### 10. In the GUI click
+### 10. In the GUI click Add Device and select your device's serial port.
+![image](https://github.com/DJthefirst/Mechanical-Midi-Music/assets/37967524/c08cc1b3-2274-4e5b-b4f6-9b4ca99496af)
+
+### 11. Once your Device is connected select it and add a Distributor. The Distributor evenly distributes notes across a pool of instruments. Connected Midi devices should automatically show under MIDI IN when the page loads. Download [Loop Midi](https://www.tobias-erichsen.de/software/loopmidi.html) if you want to play music from a DAW such as Ableton or Studio One. You can also upload midi files to be played in the browser. (The seek bar is a bit glitchy but otherwise functional).
+![image](https://github.com/DJthefirst/Mechanical-Midi-Music/assets/37967524/358a8d45-643d-4f5c-bbe5-755a3b5a826e)
+
 
 If you encounter any issues create an Issue on GitHub. *Note* This is an in-development project so expect changes, quarks, and bugs.
 
