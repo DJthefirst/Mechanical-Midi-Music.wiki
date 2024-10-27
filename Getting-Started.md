@@ -12,13 +12,13 @@ The first part you will need for this project is a microcontroller. The microcon
 
 (Binaries)
 
-# Software (*\*NOTE\** For Developers. Use at own risk. Subject to change at any time. Please wait for an official release ~Summer 2024)
+# Software (*\*NOTE\** For Developers. Use at own risk. Subject to change at any time. Please wait for an official release ~Winter 2024)
 ### 1. Download VScode and Install the Platform IO extension.
 ### 2. Download ESP32_Client_V1.0 from this Repo and open it in VS code. 
 ### 3. In VS code click the Home Icon to open platform IO, Select Boards, Search for your Dev Kit, and open the link.
 <img width="1279" alt="image" src="https://github.com/DJthefirst/Mechanical-Midi-Music/assets/37967524/9e7623ca-7136-4957-a431-923e0c0591c8">
 
-### 4. On the open webpage scroll down to configuration and copy the text, Paste this in the platformio.ini file at the root of the project replacing the existing microcontroller configuration.
+### 4. On the open webpage scroll down to configuration and copy the text, Paste this in the platformio.ini file at the root of the project making sure to replace or comment out the existing microcontroller configuration.
 ![image](https://github.com/DJthefirst/Mechanical-Midi-Music/assets/37967524/c6cce761-d77f-4738-bd3e-f3051ed7cd51)
 ![image](https://github.com/DJthefirst/Mechanical-Midi-Music/assets/37967524/508c330c-53a9-447b-842f-90cd03d10cd7)
 
