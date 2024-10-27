@@ -28,7 +28,7 @@ The first part you will need for this project is a microcontroller. The microcon
 ### 6. In src/Device.h #include your config file.
 <img width="1037" alt="image" src="https://github.com/DJthefirst/Mechanical-Midi-Music/assets/37967524/c3fcb967-df61-4a21-a7f3-ef4adef5ac7d">
 
-### 7. Plug in your microcontroller and select the upload button 
+### 7. Plug in your microcontroller and select the upload button. *Note if this step fails you might need to install a driver for your platform. Verify your device shows as a Serial Port connection in Device Manager. Refer to the manufacturer for more details.
 <img width="734" alt="image" src="https://github.com/DJthefirst/Mechanical-Midi-Music/assets/37967524/8422a4de-5383-43c5-aea7-0ebb00687927">
 
 ### 8. After Uploading simply open the [GUI](https://mechanical-midi-music.vercel.app/).
