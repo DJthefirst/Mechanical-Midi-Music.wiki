@@ -12,6 +12,6 @@ This project is still very much in the works, so new changes are constantly bein
 * Showcase
 
 ### Social
-https://www.youtube.com/@DJthefirst
-https://www.youtube.com/@MechanicalMidiMusic
-https://discord.com/invite/ASwv77nT3u
+* [Showcase Youtube Channel](https://www.youtube.com/@DJthefirst)
+* [Project Youtube Channel](https://www.youtube.com/@MechanicalMidiMusic)
+* [Discord](https://discord.com/invite/ASwv77nT3u)
