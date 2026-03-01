@@ -10,3 +10,8 @@ This project is still very much in the works, so new changes are constantly bein
 * Design Docs
 * Other Projects
 * Showcase
+
+### Social
+https://www.youtube.com/@DJthefirst
+https://www.youtube.com/@MechanicalMidiMusic
+https://discord.com/invite/ASwv77nT3u
