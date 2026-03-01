@@ -1,6 +1,6 @@
 # Welcome to the Mechanical-Midi-Music wiki!
 
-This project is still very much in the works, so new changes are constantly being made. Feel free to ask any questions in Issues or Discussions, and new thoughts and ideas are always welcome! **M³** has so far implemented PWM-based instruments (DC motor/ Coil), Shift Registers (Percussion), Floppy Drives, and Stepper Motors. With more unique instruments on the way!
+This project is still very much in the works, so new changes are constantly being made. Feel free to ask any questions in Issues or Discussions, and new thoughts and ideas are always welcome! **M³** has so far implemented PWM-based instruments (DC Motor/Coil), Shift Registers (Percussion), Floppy Drives, and Stepper Motors. With more unique instruments on the way!
 
 ### Topics
 * FAQ
